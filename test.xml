@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+
+  <channel id="bunny">
+    <display-name>Big Buck Bunny</display-name>
+  </channel>
+
+  <channel id="sintel">
+    <display-name>Sintel Movie</display-name>
+  </channel>
+
+  <channel id="bars">
+    <display-name>Color Bars</display-name>
+  </channel>
+
+  <programme start="20260424040000 +0000" stop="20260424050000 +0000" channel="bunny">
+    <title>Big Buck Bunny Demo</title>
+  </programme>
+
+  <programme start="20260424040000 +0000" stop="20260424050000 +0000" channel="sintel">
+    <title>Sintel Intro Scene</title>
+  </programme>
+
+  <programme start="20260424040000 +0000" stop="20260424050000 +0000" channel="bars">
+    <title>Test Pattern</title>
+  </programme>
+
+</tv>
